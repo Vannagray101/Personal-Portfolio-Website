@@ -407,7 +407,7 @@ section { padding: clamp(4rem, 9vw, 7rem) var(--gutter); max-width: var(--max); 
 .piece-title h4 { margin: 0 0 0.6rem; font-size: 1.5rem; }
 .piece-title .gallery-note { margin: 0; }
 .piece-concept { margin: 0; }
-.piece-concept img { width: 100%; max-height: 22rem; object-fit: contain; background: #F4F1EC; display: block; }
+.piece-concept img { width: auto; max-width: 100%; max-height: 22rem; display: block; }
 .piece-concept figcaption.credit { font-size: 0.75rem; font-style: italic; color: var(--ink-soft); padding-top: 0.35rem; }
 @media (max-width: 640px) { .piece-head { grid-template-columns: 1fr; } }
 
